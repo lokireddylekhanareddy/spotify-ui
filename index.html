@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Music App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+<h2>MyMusic</h2>
+
+<ul>
+<li onclick="showCategory('all')">Home</li>
+<li onclick="showCategory('telugu')">Telugu Songs</li>
+<li onclick="showCategory('hindi')">Hindi Songs</li>
+<li onclick="showCategory('tamil')">Tamil Songs</li>
+<li onclick="showCategory('korean')">Korean Songs</li>
+<li onclick="showFavorites()">Favorites</li>
+<li onclick="showPlaylist()">My Playlist</li>
+<li><a href="login.html">Login</a></li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<input type="text" id="search" placeholder="Search songs..." onkeyup="searchSongs()">
+
+<h1>Music Library</h1>
+
+<div class="songs" id="songs"></div>
+
+</div>
+
+<div class="player">
+<p id="songTitle">No song playing</p>
+<button onclick="play()">▶</button>
+<button onclick="pause()">⏸</button>
+</div>
+
+<audio id="audio"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
